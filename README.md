@@ -240,11 +240,11 @@ The repository includes the academic project documentation and presentation.
 ---
 ## Achievements & Recognition
 
--Received project funding and recognition through the Karnataka State Council for Science and Technology (KSCST).
+- Received project funding and recognition through the Karnataka State Council for Science and Technology (KSCST).
 
--The project was selected for the Smart India Hackathon (SIH) internal round.
+- The project was selected for the Smart India Hackathon (SIH) internal round.
 
--The project was presented at an academic project exhibition.
+- The project was presented at an academic project exhibition.
 
 ## Project Team
 
